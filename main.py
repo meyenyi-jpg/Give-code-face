@@ -1,4 +1,3 @@
-
 # Mobile Money Fee Calculator
 
 Balance = 15345
@@ -40,4 +39,4 @@ else:
          print("Transfer amount: GH₵", Amount)
          print("Transfer fee: GH₵", Fee)
          print("Total amount: GH₵", Total)
-
+        

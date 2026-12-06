@@ -6,7 +6,8 @@ Chosen brief: Mobile money fee calculator
 # How to run main.py
 1. Open the app
 2. Input the amount you want to send
-3. Wait for the app to display your total amount which is how much you’re sending plus the fees.
+3. Click the calculate button
+4. Wait for the app to display your total amount which is how much you’re sending plus the fees.
 
 # Link
 https://cedi-transfer-fee-guide.lovable.app
